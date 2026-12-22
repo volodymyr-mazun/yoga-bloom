@@ -1,23 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Web Team Project Template</title>
-    <link rel="stylesheet" href="./css/styles.css" />
-  </head>
-  <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
 
-    <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/vite-promo.html" />
-      <load src="./partials/badges.html" />
-    </main>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Discover YogaBloom yoga classes, meet our professional instructors and find the perfect plan for your yoga journey." />
 
+  <title>YogaBloom | Yoga Studio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Modern Normalize -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <load src="./partials/header.html" />
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <load src="./partials/hero.html" />
+    <load src="./partials/yoga-classes.html" />
+    <load src="./partials/team.html" />
+    <load src="./partials/gallery.html" />
+    <load src="./partials/about-us.html" />
+    <load src="./partials/testimonials.html" />
+    <load src="./partials/pricing.html" />
+  </main>
+
+  <!-- Footer -->
+  <footer>
     <load src="./partials/footer.html" />
+  </footer>
 
-    <script type="module" src="./main.js"></script>
-  </body>
+  <!-- Mobile menu -->
+  <load src="./partials/mobile-menu.html" />
+
+  <!-- Modal window -->
+  <load src="./partials/modal.html" />
+
+  <!-- Scripts -->
+  <script type="module" src="./main.js"></script>
+</body>
+
 </html>
